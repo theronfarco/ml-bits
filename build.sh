@@ -2,4 +2,4 @@
 
 set -xe
 
-gcc -Wall -Wextra -o main main.c
+clang -Wall -Wextra -Werror -o main main.c
